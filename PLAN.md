@@ -18,7 +18,7 @@ The primitive reconstruction remains an optional explanatory hypothesis. A compl
 
 ## Open work
 
-- Examine one existing dissertation case together with the expert. [The Stagville case](knowledge/03-examples/Stagville-Case.md) is prepared as the candidate. Fix its source location, interpretation, relevant R/H links, intended operation and independently stated expected behavior before a historical fixture is adopted.
+- Examine one existing dissertation case together with the expert. [The Stagville case](knowledge/03-examples/Stagville-Case.md) is the first one, by the owner's decision of 2026-12-17. Further examples follow, and their selection is open. Fix its source location, interpretation, relevant R/H links, intended operation and independently stated expected behavior before a historical fixture is adopted.
 - Resolve the specific semantic distinctions in the integrated register, especially coexistence versus exclusion, source versus interpretation time, explicit missingness and revision of dependent results.
 - Assess the primitive reconstruction by its additional explanatory or practical contribution to that case. Retain unresolved dependencies as hypotheses.
 - Extend the existing comparison only where a source passage, equivalent encoding and operation support a capability finding. Replace exploratory ratings with reviewed evidence before using them in a publication.

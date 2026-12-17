@@ -32,7 +32,7 @@ The theoretical strand connects the dissertation's foundation with representatio
 ## Evidence & Examples (03-examples/)
 
 - [[Examples-Overview]] describes the invented teaching scenarios.
-- [[Stagville-Case]] describes a candidate case on a real source, awaiting the owner's decision.
+- [[Stagville-Case]] describes the first case on a real source.
 - [[Project-Evidence]] separates dissertation-backed examples from candidate project extensions.
 
 ## Design (04-design/)

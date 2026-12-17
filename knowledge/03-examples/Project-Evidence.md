@@ -27,7 +27,7 @@ The dissertation documents historical financial sources, TEI annotation, RDF tra
 | Spreadsheet-to-RDF transformation | pp. 166–168 | Transformation provenance and preservation |
 | Wheaton network and Basel aggregation | pp. 198–201 | Role relations, aggregation and drill-down with documented limitations |
 
-The Stagville store book (p. 23) is worked out as a candidate for the first source case in [[Stagville-Case]], which writes amounts in two currencies under the same sign.
+The Stagville store book (p. 23) is the first source case, described in [[Stagville-Case]]. It writes amounts in two currencies under the same sign.
 
 The timber comparison (pp. 37–38) illustrates different scholarly conversions using different evidence and methods. It is not a controlled rereading of one entry. The RDF-star example (pp. 123–125) illustrates competing assertions; its confidence numbers are not empirical observations. The hypergraph and the Rust temporal experiment have different domains and are not yet one historical demonstrator.
 

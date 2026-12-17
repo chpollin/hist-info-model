@@ -10,7 +10,7 @@ status: draft
 
 ## Summary
 
-The Stagville store book of 1808 is a candidate for the first case on a real source. It writes pounds, shillings and pence in two different currencies, and the sign for the pound is the same in both. A sum that ignores the difference is wrong, while the book itself supplies the evidence for telling the two apart. The case was found by an LLM agent on 2026-12-17 in the published transcription. Nobody has checked it against the page images, no historian has confirmed the reading, and the project owner has not adopted it.
+The Stagville store book of 1808 is the first case on a real source, by the project owner's decision of 2026-12-17. It writes pounds, shillings and pence in two different currencies, and the sign for the pound is the same in both. A sum that ignores the difference is wrong, while the book itself supplies the evidence for telling the two apart. The case was found by an LLM agent on 2026-12-17 in the published transcription. Nobody has checked it against the page images, and no historian has confirmed the reading.
 
 ## Source
 
@@ -56,7 +56,6 @@ The timber measurements in the dissertation (pp. 37–38) compare three modern s
 - Check the cited entries and the abbreviation against the page images.
 - Find period evidence for both currency ratios, and ask a historian of the region whether the practice is already described.
 - Settle the licence of transcription and images with the edition.
-- Decide whether this becomes the case. The decision is the project owner's.
 
 ## Related
 

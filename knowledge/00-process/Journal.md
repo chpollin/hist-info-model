@@ -10,11 +10,14 @@ status: active
 
 ## Open
 
-- The owner decides whether [[Stagville-Case]] becomes the first case on a real source. Its readings still need a check against the page images.
+- The readings in [[Stagville-Case]] need a check against the page images.
+- The owner expects that the argument needs many examples. Which ones and how many is decided when work resumes. [[Project-Evidence]] lists the existing candidates.
 
 ## 2026-12-17
 
-### Candidate case on a real source
+### First case on a real source
+
+The owner decided that [[Stagville-Case]] is the first case and that a paper follows from the cases. The undertaking is dormant. The database kernel, the agent environment and a funding proposal wait until the cases have shown their use.
 
 The owner asked for curation of the undertaking. A reading of the dissertation passages on units showed that the timber example has no single entry read in two ways. The Stagville transcription in DEPCHA contains amounts in two currencies under the same sign, together with internal evidence for the ratio. The finding is recorded in [[Stagville-Case]] as a candidate, and `scripts/check_stagville_case.py` recomputes its figures. No page image was read, and nothing was implemented.
 
