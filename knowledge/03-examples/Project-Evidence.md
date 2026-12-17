@@ -1,7 +1,7 @@
 ---
 type: knowledge
 created: 2026-03-22
-updated: 2026-10-15
+updated: 2026-12-17
 tags: [evidence, projects, depcha, sugw, m3gim, zbz, consolidated]
 status: draft
 ---
@@ -26,6 +26,8 @@ The dissertation documents historical financial sources, TEI annotation, RDF tra
 | TEI wording, quantities, units and normalized forms | pp. 158–164 | R-S2.1, R-S1.2, R-E2.1 |
 | Spreadsheet-to-RDF transformation | pp. 166–168 | Transformation provenance and preservation |
 | Wheaton network and Basel aggregation | pp. 198–201 | Role relations, aggregation and drill-down with documented limitations |
+
+The Stagville store book (p. 23) is worked out as a candidate for the first source case in [[Stagville-Case]], which writes amounts in two currencies under the same sign.
 
 The timber comparison (pp. 37–38) illustrates different scholarly conversions using different evidence and methods. It is not a controlled rereading of one entry. The RDF-star example (pp. 123–125) illustrates competing assertions; its confidence numbers are not empirical observations. The hypergraph and the Rust temporal experiment have different domains and are not yet one historical demonstrator.
 
@@ -59,6 +61,7 @@ Pollin, C. (2025). *Modelling, Operationalising and Exploring Historical Informa
 
 ## Related
 
+- [[Stagville-Case]]
 - [[Examples-Overview]]
 - [[Requirements]]
 - [[Approaches-Comparison]]

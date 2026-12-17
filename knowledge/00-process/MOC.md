@@ -1,7 +1,7 @@
 ---
 type: knowledge
 created: 2026-03-22
-updated: 2026-11-10
+updated: 2026-12-17
 tags: [moc, navigation, vault-structure]
 status: draft
 ---
@@ -32,6 +32,7 @@ The theoretical strand connects the dissertation's foundation with representatio
 ## Evidence & Examples (03-examples/)
 
 - [[Examples-Overview]] describes the invented teaching scenarios.
+- [[Stagville-Case]] describes a candidate case on a real source, awaiting the owner's decision.
 - [[Project-Evidence]] separates dissertation-backed examples from candidate project extensions.
 
 ## Design (04-design/)

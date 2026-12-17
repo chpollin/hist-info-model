@@ -1,7 +1,7 @@
 ---
 type: knowledge
 created: 2026-03-21
-updated: 2026-10-15
+updated: 2026-12-17
 tags: [paper, outline, data-model-foundations, historical-information]
 status: draft
 ---
@@ -48,7 +48,7 @@ The [canonical requirements integration](https://github.com/DigitalHumanitiesCra
 - Locate the bounded Ivory KLEIO temporal experiment through the canonical integration.
 - Use its existing synthetic alternatives/interval case to explain selected operations and semantic limits.
 - Keep the later synthetic agent interpretation case separate from the implemented temporal contract.
-- Use [[Project-Evidence]] as the inventory of potential real project cases. These are not already executed implementation experiments.
+- Use [[Project-Evidence]] as the inventory of potential real project cases. These are not already executed implementation experiments. [[Stagville-Case]] is the candidate for the first one.
 - Distinguish runnable behaviour, historical adequacy and scholarly acceptance.
 
 ## 6. Discussion

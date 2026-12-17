@@ -16,7 +16,7 @@ The static teaching prototype uses invented scenarios. Comparative ratings and g
 - `knowledge/00-process/Journal.md` opens with incoming deltas under `## Open` until they are integrated into their owning document, and records integrated transitions.
 - `data/` contains the exploratory JSON artifacts.
 - `site/` contains static HTML/CSS/JavaScript and locally supplied D3 visualizations.
-- `scripts/` contains structural validators.
+- `scripts/` contains structural validators and the arithmetic check of the Stagville case.
 
 ## Key Principles
 

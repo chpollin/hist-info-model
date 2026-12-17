@@ -1,7 +1,7 @@
 ---
 type: knowledge
 created: 2026-03-21
-updated: 2026-11-14
+updated: 2026-12-17
 tags: [process-document, promptotyping, historical-information]
 status: active
 ---
@@ -10,7 +10,13 @@ status: active
 
 ## Open
 
-Nothing open.
+- The owner decides whether [[Stagville-Case]] becomes the first case on a real source. Its readings still need a check against the page images.
+
+## 2026-12-17
+
+### Candidate case on a real source
+
+The owner asked for curation of the undertaking. A reading of the dissertation passages on units showed that the timber example has no single entry read in two ways. The Stagville transcription in DEPCHA contains amounts in two currencies under the same sign, together with internal evidence for the ratio. The finding is recorded in [[Stagville-Case]] as a candidate, and `scripts/check_stagville_case.py` recomputes its figures. No page image was read, and nothing was implemented.
 
 ## 2026-11-14
 
