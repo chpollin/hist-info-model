@@ -1,7 +1,7 @@
 ---
 type: knowledge
 created: 2026-03-21
-updated: 2026-12-17
+updated: 2026-12-27
 tags: [paper, outline, data-model-foundations, historical-information]
 status: draft
 ---
@@ -45,9 +45,9 @@ The [canonical requirements integration](https://github.com/DigitalHumanitiesCra
 
 ## 5. Implementation Experiment
 
-- Locate the bounded Ivory KLEIO temporal experiment through the canonical integration.
-- Use its existing synthetic alternatives/interval case to explain selected operations and semantic limits.
-- Keep the later synthetic agent interpretation case separate from the implemented temporal contract.
+- Describe the prototype of Ivory KLEIO through its [core model](https://github.com/DigitalHumanitiesCraft/ivory-kleio/blob/codex/temporal-prototype/knowledge/core-model.md) and its [engine architecture](https://github.com/DigitalHumanitiesCraft/ivory-kleio/blob/codex/temporal-prototype/knowledge/engine-architecture.md).
+- Use its invented [case files](https://github.com/DigitalHumanitiesCraft/ivory-kleio/blob/codex/temporal-prototype/cases/) to explain selected operations and semantic limits.
+- Keep the [use through agents](https://github.com/DigitalHumanitiesCraft/ivory-kleio/blob/codex/temporal-prototype/knowledge/agent-interface-specification.md), which is specified and not built, separate from the implemented behaviour.
 - Use [[Project-Evidence]] as the inventory of potential real project cases. These are not already executed implementation experiments. [[Stagville-Case]] is the first one to be worked out, and further cases are needed.
 - Distinguish runnable behaviour, historical adequacy and scholarly acceptance.
 

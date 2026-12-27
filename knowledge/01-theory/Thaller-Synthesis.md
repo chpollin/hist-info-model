@@ -1,7 +1,7 @@
 ---
 type: knowledge
 created: 2026-03-21
-updated: 2026-10-15
+updated: 2026-12-27
 tags: [historical-information, thaller, ivory-stack, synthesis]
 status: draft
 ---
@@ -74,7 +74,7 @@ Factoid/STAR and FactGrid are comparison candidates for attributed and competing
 
 ### Die Interdependenz
 
-Dependencies between value representation, context and operations should be expressed by concrete inputs, rules and results. The inherited statement that the components cannot be implemented separately requires primary verification. The bounded temporal experiment in Ivory KLEIO intentionally isolates one distinction and makes no claim to implement the full programme.
+Dependencies between value representation, context and operations should be expressed by concrete inputs, rules and results. The inherited statement that the components cannot be implemented separately requires primary verification. The [prototype](https://github.com/DigitalHumanitiesCraft/ivory-kleio/blob/codex/temporal-prototype/knowledge/core-model.md) of Ivory KLEIO treats rules, units and styles of dating as claims and evaluates them together. It makes no claim to implement the full programme, and no scholar has reviewed its model.
 
 ## Divergenz
 
@@ -100,7 +100,7 @@ The dissertation's use of graphoid also needs clarification. Its discussion of i
 
 ## Produktivstes Ergebnis
 
-The existing materials can be connected through a common account of source evidence, interpretation and operations. The dissertation supplies the prior argument and examples. This repository supplies candidate theoretical derivations and comparison requirements. Ivory KLEIO supplies provisional operation requirements and a bounded executable temporal contract.
+The existing materials can be connected through a common account of source evidence, interpretation and operations. The dissertation supplies the prior argument and examples. This repository supplies candidate theoretical derivations and comparison requirements. Ivory KLEIO supplies provisional operation requirements and an executable prototype of a database.
 
 A research contribution can be stated after the correspondences, differences and remaining behaviors have evidence. An unmatched label in the mapping alone establishes neither novelty nor an impossibility in existing approaches.
 

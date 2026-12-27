@@ -1,7 +1,7 @@
 ---
 type: knowledge
 created: 2026-03-21
-updated: 2026-12-17
+updated: 2026-12-27
 tags: [process-document, promptotyping, historical-information]
 status: active
 ---
@@ -14,6 +14,10 @@ status: active
 - The owner expects that the argument needs many examples. Which ones and how many is open. [[Project-Evidence]] lists the existing candidates.
 
 ## 2026-12-27
+
+### Statements about the prototype brought up to date
+
+The owner ordered that the undertaking be curated and the session closed. README, [[Thaller-Synthesis]], [[Approaches-Comparison]] and [[Paper-Outline]] still described Ivory KLEIO as a planned engine or as a temporal experiment. They now refer to the prototype, which has storage, indexes and evaluation of its own. The [journal](https://github.com/DigitalHumanitiesCraft/ivory-kleio/blob/codex/temporal-prototype/knowledge/journal.md) there holds the evidence. No theoretical statement was changed.
 
 ### Undertaking resumed with a prototype and a native engine as its aim
 

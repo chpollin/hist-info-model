@@ -8,7 +8,7 @@ status: active
 
 # Plan
 
-The dissertation and both requirement registers are connected by the [requirements integration](https://github.com/DigitalHumanitiesCraft/ivory-kleio/blob/codex/temporal-prototype/knowledge/requirements-integration.md). The conceptual foundation, proposed reconstructions, existing source examples and bounded executable evidence now have distinct roles. Consolidation does not validate the comparative ratings or adopt a general historical model.
+The dissertation and both requirement registers are connected by the [requirements integration](https://github.com/DigitalHumanitiesCraft/ivory-kleio/blob/codex/temporal-prototype/knowledge/requirements-integration.md). The conceptual foundation, proposed reconstructions, existing source examples and executable prototype now have distinct roles. Consolidation does not validate the comparative ratings or adopt a general historical model.
 
 ## Existing research
 

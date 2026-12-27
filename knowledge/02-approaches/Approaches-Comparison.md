@@ -1,7 +1,7 @@
 ---
 type: knowledge
 created: 2026-03-22
-updated: 2026-10-15
+updated: 2026-12-27
 tags: [approaches, comparison, evaluation, historical-information, consolidated]
 status: draft
 ---
@@ -91,7 +91,7 @@ The comparison concerns the conceptual designs recorded in Thaller (2018–2021)
 
 Recorded Ivory component identifiers include IvI (Infons), IvF (Frozen Algorithms), IvN (Grey Numbers), IvT (Linguistic Variables), IvC (Fuzzy Control), IvG (Co-Reference Graphs) and IvM (Information Objects). The component inventory and interpretation belong in [[Thaller-Synthesis]].
 
-Review must distinguish design proposals, historical implementations and the current bounded Ivory KLEIO experiment. The latter does not establish implementation of the entire conceptual stack. Claims that this design has the highest coverage require an evidence-based comparison that is still open.
+Review must distinguish design proposals, historical implementations and the current prototype of Ivory KLEIO. The latter does not establish implementation of the entire conceptual stack. Claims that this design has the highest coverage require an evidence-based comparison that is still open.
 
 Retained references are Thaller (2018), “On Information in Historical Sources”, Thaller (2020), “On Vagueness and Uncertainty”, Appendix III, and Thaller (2021), work on historical information and graph structures.
 
