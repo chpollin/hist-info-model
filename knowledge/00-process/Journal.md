@@ -10,8 +10,14 @@ status: active
 
 ## Open
 
-- The readings in [[Stagville-Case]] need a check against the page images.
-- The owner expects that the argument needs many examples. Which ones and how many is decided when work resumes. [[Project-Evidence]] lists the existing candidates.
+- One page of [[Stagville-Case]] was compared with its image by an LLM agent on 2026-12-27. The other pages are unchecked, and no person has verified any reading.
+- The owner expects that the argument needs many examples. Which ones and how many is open. [[Project-Evidence]] lists the existing candidates.
+
+## 2026-12-27
+
+### Undertaking resumed with a prototype and a native engine as its aim
+
+The owner resumed the undertaking and commissioned a prototype of a general database for historical information. This supersedes the order of 2026-12-17, in which the kernel waited for the cases. The owner then decided that a native database technology is to be developed. The [plan](https://github.com/DigitalHumanitiesCraft/ivory-kleio/blob/codex/temporal-prototype/knowledge/plan.md) and the [journal](https://github.com/DigitalHumanitiesCraft/ivory-kleio/blob/codex/temporal-prototype/knowledge/journal.md) of Ivory KLEIO own this work. The Stagville case remains the first real source and is continued there as a milestone.
 
 ## 2026-12-17
 

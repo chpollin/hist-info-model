@@ -1,6 +1,6 @@
 # Foundations for a Data Model of Historical Information
 
-This repository develops the theoretical and comparative strand of the existing research on historical information. Pollin's 2025 dissertation supplies its conceptual foundation, the Bookkeeping Ontology, DEPCHA workflows and scholar-centred modelling. Ivory KLEIO develops operational specifications and a bounded temporal experiment within the same undertaking.
+This repository develops the theoretical and comparative strand of the existing research on historical information. Pollin's 2025 dissertation supplies its conceptual foundation, the Bookkeeping Ontology, DEPCHA workflows and scholar-centred modelling. Ivory KLEIO develops a native database technology for historical information within the same undertaking. Its [prototype](https://github.com/DigitalHumanitiesCraft/ivory-kleio/blob/codex/temporal-prototype/knowledge/core-model.md) exists, and the native engine is [planned](https://github.com/DigitalHumanitiesCraft/ivory-kleio/blob/codex/temporal-prototype/knowledge/plan.md).
 
 The [shared requirements integration](https://github.com/DigitalHumanitiesCraft/ivory-kleio/blob/codex/temporal-prototype/knowledge/requirements-integration.md) maps every R requirement and H operation candidate to dissertation passages, existing examples, evidence limits and specific open questions. The local [knowledge map](knowledge/00-process/MOC.md) routes to the maintained theoretical documents. [PLAN.md](PLAN.md) carries future work.
 
@@ -8,7 +8,7 @@ The [shared requirements integration](https://github.com/DigitalHumanitiesCraft/
 
 The dissertation elaborates human agency, context sensitivity, multiperspectivity and uncertainty, and includes source veto as a historiographic principle. The later P1/P2/P3 reconstruction is a hypothesis about their organization. Its additional explanatory value and its proposed derivations remain open.
 
-The R register preserves representation needs, including source types, materiality, category provenance and transmission gaps. The H register emphasizes executable operations, revision and agent-mediated research. Their relationship is many-to-many. A general database engine and the agent harness remain proposed.
+The R register preserves representation needs, including source types, materiality, category provenance and transmission gaps. The H register emphasizes executable operations, revision and agent-mediated research. Their relationship is many-to-many. The native engine and the agent harness remain proposed.
 
 ## Examples and comparison
 
